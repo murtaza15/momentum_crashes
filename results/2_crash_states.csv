@@ -1,0 +1,5 @@
+State,Months,Avg monthly return,Worst month
+"Bull market, market falls",352,0.0055,-0.1221
+"Bull market, market rises",566,0.0101,-0.1260
+"Bear market, market falls",119,0.0319,-0.0994
+"Bear market, market rebounds",156,-0.0264,-0.5261

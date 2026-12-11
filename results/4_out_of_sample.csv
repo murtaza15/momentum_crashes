@@ -1,0 +1,4 @@
+Period,Months,Sharpe plain,Sharpe managed,Worst month plain,Worst month managed,Max DD plain,Max DD managed
+Full sample 1927–2026,1193,0.4524,0.8722,-0.5261,-0.2899,-0.7844,-0.4262
+Paper's sample 1927–2011,1016,0.4871,0.9353,-0.5261,-0.2899,-0.7844,-0.4262
+Out-of-sample 2012–2026,177,0.2136,0.4023,-0.1621,-0.0971,-0.2538,-0.1856

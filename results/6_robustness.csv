@@ -1,0 +1,7 @@
+Setting,Sharpe plain,Sharpe managed,Max position
+Lookback 1 month,0.4555,0.8861,6.7003
+Lookback 3 months,0.4555,0.9006,5.4534
+Lookback 6 months (baseline),0.4524,0.8722,4.4386
+Lookback 12 months,0.4468,0.8300,3.7798
+Position capped at 2x,0.4524,0.8270,2.0000
+Position capped at 1.5x,0.4524,0.7551,1.5000
